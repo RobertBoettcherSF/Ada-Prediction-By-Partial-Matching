@@ -6,6 +6,6 @@ project Ppm is
 
    package Compiler is
       -- -gnata enforces pragma Assert statements
-      for Default_Switches ("Ada") use ("-g", "-O2", "-gnata");
+      for Default_Switches ("Ada") use ("-g", "-O2", "-gnata", "-gnat2022", "-gnatwa");
    end Compiler;
 end Ppm;
